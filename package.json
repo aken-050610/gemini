@@ -5,5 +5,7 @@
   "scripts": {
     "dev": "node src/index.js"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "@types/node": "^25.9.1"
+  }
 }
